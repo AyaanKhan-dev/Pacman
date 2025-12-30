@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pac-Man Smooth Proper</title>
+<style>
+    body {
+    text-align: center;
+}
+
+#board {
+    background-color: black;
+}
+
+body {
+  background:black;
+  color:yellow;
+  text-align:center;
+  font-family:Arial;
+}
+
+canvas {
+  display:block;
+  margin:auto;
+  background:black;
+  border:3px solid blue;
+}
+
+#message {
+  color: red;
+  font-size: 40px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+<h2>PAC-MAN</h2>
+<p>Arrow keys to move</p>
+<canvas id="game" width="560" height="420"></canvas>
+<p id="score">Score: 0</p>
+<div id="message"></div>
+<script src="pacman.js"></script>
+</body>
+</html>
